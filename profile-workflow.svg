@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="489" viewBox="0 0 880 489" role="img" aria-labelledby="title">
+  <title id="title">An engineering request routes to specialist agents and on to human review</title>
+  <defs>
+    <clipPath id="card"><rect width="880" height="489" rx="18" /></clipPath>
+    <linearGradient id="backdrop" x2="1" y2="1">
+      <stop stop-color="#090e19" />
+      <stop offset="1" stop-color="#103349" />
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#1882a9" stop-opacity=".64" />
+      <stop offset="1" stop-color="#0c273e" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="points" width="29" height="29" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.5" fill="#6ab6d6" opacity=".24" />
+    </pattern>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="880" height="489" fill="url(#backdrop)" />
+    <ellipse cx="438" cy="247" rx="406" ry="258" fill="url(#halo)" />
+    <rect width="880" height="489" fill="url(#points)" />
+    <path d="M211 238h118m222 0h118M440 203v-50m0 120v50" fill="none" stroke="#79d9f4" stroke-width="4" opacity=".58" />
+    <path d="m308 225 17 13-17 13m335-26 17 13-17 13" fill="none" stroke="#8ce9ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="440" cy="145" r="14" fill="#23779b" stroke="#87d9f1" stroke-width="2" />
+    <circle cx="440" cy="331" r="14" fill="#23779b" stroke="#87d9f1" stroke-width="2" />
+    <g stroke-width="2.5">
+      <rect x="48" y="200" width="163" height="76" rx="18" fill="#122b41" stroke="#4382a0" />
+      <rect x="329" y="200" width="222" height="76" rx="18" fill="#163c50" stroke="#66dcef" />
+      <rect x="669" y="200" width="165" height="76" rx="18" fill="#122b41" stroke="#4382a0" />
+    </g>
+    <g font-family="system-ui, sans-serif" font-weight="650" font-size="30" fill="#e9f6ff" text-anchor="middle">
+      <text x="130" y="249">Request</text>
+      <text x="440" y="249">Specialists</text>
+      <text x="752" y="249">Review</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="878" height="487" rx="17" fill="none" stroke="#315872" stroke-width="2" />
+</svg>
